@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Snake Arena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div>
+        <p class="eyebrow">ARCADE ONLINE</p>
+        <h1>Snake <span>Arena</span></h1>
+        <p class="sub">Jogue, marque pontos e dispute o ranking mundial.</p>
+      </div>
+      <div class="account">
+        <img id="avatar" alt="" hidden>
+        <span id="user-label">Você não está conectado</span>
+        <button id="sign-in" class="google-btn"><span class="google-g">G</span> Entrar com Google</button>
+        <button id="sign-out" class="secondary" hidden>Sair</button>
+      </div>
+    </header>
+
+    <section class="layout">
+      <section class="game-panel panel">
+        <div class="stats">
+          <div><small>PONTUAÇÃO</small><strong id="score">0</strong></div>
+          <div><small>MELHOR NESTA SESSÃO</small><strong id="session-best">0</strong></div>
+          <div><small>STATUS</small><strong id="status">Pronto</strong></div>
+        </div>
+        <canvas id="game" width="600" height="600" aria-label="Jogo Snake Arena"></canvas>
+        <div class="game-actions">
+          <button id="start" class="primary">Começar jogo</button>
+          <button id="pause" class="secondary" disabled>Pausar</button>
+        </div>
+        <div class="touch-controls" aria-label="Controles direcionais">
+          <button data-dir="up" aria-label="Cima">▲</button>
+          <div><button data-dir="left" aria-label="Esquerda">◀</button><button data-dir="down" aria-label="Baixo">▼</button><button data-dir="right" aria-label="Direita">▶</button></div>
+        </div>
+        <p class="hint">Use as setas ou WASD. No celular, use os controles direcionais.</p>
+        <p id="message" class="message" role="status">Entre com Google para registrar sua pontuação no ranking.</p>
+      </section>
+
+      <aside class="ranking-panel panel">
+        <div class="ranking-head">
+          <div><p class="eyebrow">COMPETIÇÃO GLOBAL</p><h2>Top 3 jogadores</h2></div>
+          <span class="live-dot">AO VIVO</span>
+        </div>
+        <ol id="leaderboard" class="leaderboard"><li class="empty">Carregando ranking…</li></ol>
+        <p class="ranking-note">O ranking é compartilhado entre todos os jogadores.</p>
+        <div class="rules">
+          <h3>Como jogar</h3>
+          <p>Coma as frutas para ganhar 10 pontos. Não bata nas paredes nem no próprio corpo. A velocidade aumenta conforme sua pontuação sobe.</p>
+        </div>
+      </aside>
+    </section>
+    <footer>Snake Arena · Feito para jogar no navegador</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+// Copie este arquivo para "firebase-config.js" e preencha com os dados do seu projeto Firebase.
+export const firebaseConfig = {
+  apiKey: "SUA_API_KEY",
+  authDomain: "SEU-PROJETO.firebaseapp.com",
+  projectId: "SEU-PROJETO",
+  storageBucket: "SEU-PROJETO.appspot.com",
+  messagingSenderId: "SEU_SENDER_ID",
+  appId: "SEU_APP_ID"
+};
